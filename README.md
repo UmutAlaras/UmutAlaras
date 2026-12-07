@@ -1,32 +1,32 @@
-## Merhaba, ben Umut 👋
+## Hi, I'm Umut 👋
 
-YouTube kanalları için video üretimini baştan sona otomatikleştiren araçlar yazıyorum: metin, seslendirme, görsel, render ve yükleme tek bir hatta. Yapay zekâyı (özellikle Claude) bu hatların içinde çalışan bir ekip arkadaşı gibi kullanıyorum.
+International Trade student with a web development background. I build small, practical tools for foreign trade paperwork and use AI (mostly Claude) as a teammate inside my own workflows.
 
-### Üzerinde çalıştıklarım
+### Featured
+
+**📦 [TradeDoc Diff](https://github.com/UmutAlaras/tradedoc-diff)** · [Try it in your browser](https://umutalaras.github.io/tradedoc-diff/)  
+Checks a commercial invoice against its packing list and flags quantity, weight, HS code and missing-item mismatches. Runs fully in the browser, so files never leave your computer. Exports an Excel report.  
+`JavaScript` `HTML` `CSS`
+
+**🧠 Open-source contributions: [Avenoxbeyin](https://github.com/avenoxai/avenoxbeyin)**  
+An open-source AI second brain (Obsidian + Claude Code). My merged pull requests:
+- [#1157](https://github.com/avenoxai/avenoxbeyin/pull/1157): fix in the `doctor` health check (archive hint no longer counts private notes)
+- [#920](https://github.com/avenoxai/avenoxbeyin/pull/920): docs fix for the Windows setup link  
+Listed as a contributor in [v3.21.0](https://github.com/avenoxai/avenoxbeyin/releases/tag/v3.21.0).
+
+### Other things I build (private for now)
+
+**🤖 Personal assistant.** A voice and text assistant on my own server. I send a Telegram voice note, text or photo; Gemini understands it and the bot saves the task, reminder, note or meal (with a calorie estimate). Comes with a small web dashboard.  
+`Node.js` `Gemini API` `Telegram Bot API` `Linux` `Tailscale`
 
 **📈 Ekonomi Defteri** · [youtube.com/@EkonomiDefteri](https://www.youtube.com/@EkonomiDefteri)  
-Türkçe finans anlatan whiteboard tarzı bir YouTube kanalı ve onun üretim merkezi. Videolar React ve Remotion ile kodla çiziliyor; seslendirme, kapak, SEO metni, takvim ve izlenme analizi aynı projede, komut satırından yönetiliyor.  
-`TypeScript` `React` `Remotion` `Node.js`
+A Turkish whiteboard-style economics channel. Videos are drawn with code (React + Remotion); voice-over, thumbnails and scheduling are handled from one project.  
+`TypeScript` `React` `Remotion`
 
-**🎬 Video üretim hattı (İngilizce kanal)**  
-İngilizce, yüzsüz bir YouTube kanalı için Python ile kurulmuş bir hat: haftalık tema takvimi, Shorts ve uzun video senaryoları, seslendirme, görsel seçimi, render ve toplu yükleme.  
-`Python` `FFmpeg`
+### Tools I use
 
-**🤖 Asistan**  
-Kendi sunucumda çalışan, sesli ve yazılı kişisel asistanım. Telegram'dan sesli mesaj, yazı ya da fotoğraf atıyorum; Gemini ne dediğimi anlıyor, bot da görevi, hatırlatmayı, notu ya da yemeği (kalori tahminiyle) kendisi kaydediyor. Yanında takvim, kalori ve kilo takibini gösteren bir web paneli var.  
-- Dış bağımlılığı olmayan tek bir Node.js süreci: HTTP API, web paneli, canlı akış (SSE) ve Telegram botu bir arada
-- Yapay zekânın cevabı sabit bir şemaya göre doğrulanıyor, şema dışı her şey reddediliyor
-- Sunucu dışarıya kapalı; erişim yalnızca Tailscale üzerinden, HTTPS ile
-- Atomik veri yazımı, günlük yedek ve `node --test` ile testler
+`JavaScript` · `TypeScript` · `Python` · `React` · `Node.js` · `Remotion` · `FFmpeg` · `Linux` · `Gemini API` · `Claude Code`
 
-`Node.js` `Gemini API` `Telegram Bot API` `Linux` `systemd` `Tailscale`
-
-> Bu projelerin kodu şimdilik özel; merak edersen yazabilirsin.
-
-### Kullandıklarım
-
-`Python` · `TypeScript` · `JavaScript` · `React` · `Remotion` · `Node.js` · `FFmpeg` · `Linux` · `Gemini API` · `Claude Code`
-
-### İletişim
+### Contact
 
 [LinkedIn](https://www.linkedin.com/in/umut-ali-alara%C5%9F-b773b1284/)
