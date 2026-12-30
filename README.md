@@ -1,6 +1,6 @@
 ## Hi, I'm Umut 👋
 
-International Trade student with a web development background. I build small, practical tools for foreign trade paperwork, with AI (mostly Claude) as a teammate.
+International Trade student with a web development background. I build small, practical tools for foreign trade paperwork and job applications, with AI (mostly Claude) as a teammate.
 
 ### 📦 TradeDoc Diff
 
@@ -19,6 +19,18 @@ International Trade student with a web development background. I build small, pr
 - Runs fully in the browser: files never leave your computer
 
 **[▶ Try it](https://umutalaras.github.io/tradedoc-diff/)** · [Source code](https://github.com/UmutAlaras/tradedoc-diff) · `JavaScript` `HTML` `CSS`
+
+### ✂️ ATS Tailor
+
+**AI-written CVs often contain invented facts.** ATS Tailor adapts your CV to a job description, then checks the AI's answer against your real profile.
+
+- Removes skills and numbers that are not in your profile, and warns about doubtful lines
+- Shows which keywords of the job description your profile covers
+- Works with your own API key, or with any AI chat by copy and paste
+- Exports a PDF with selectable text, in seven CV languages
+- No account and no server: your profile is saved in your browser
+
+**[▶ Try it](https://umutalaras.github.io/ats-cv-tailor/)** · [Source code](https://github.com/UmutAlaras/ats-cv-tailor) · `JavaScript` `HTML` `CSS`
 
 ### 🧠 Open-source contributions
 
